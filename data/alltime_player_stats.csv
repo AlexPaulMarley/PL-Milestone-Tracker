@@ -892,7 +892,7 @@
 891,Mason Holgate,137,3,West Bromwich Albion,False,Centre Central Defender,Jamaica,22 October 1996,181879
 892,Riccardo Scimeca,137,3,,False,Defender,England,13 June 1975,97880
 893,Nicklas Bendtner,136,32,,False,Centre Striker,Denmark,16 January 1988,167192
-894,Nicolás Otamendi,136,8,Benfica,False,Central Defender,Argentina,12 February 1988,258178
+894,Nicolás Otamendi,136,8,River Plate,False,Central Defender,Argentina,12 February 1988,797129
 895,Chris Marsden,136,6,,False,Midfielder,England,3 January 1969,1994
 896,Gary Rowett,136,5,,False,Defender,England,6 March 1974,2874
 897,Jody Morris,136,5,Millwall,False,Midfielder,England,22 December 1978,353097
@@ -1120,7 +1120,7 @@
 1119,Charlie Austin,111,34,Swindon Town,False,Centre Striker,England,5 July 1989,97353
 1120,Carl Cort,111,28,Brentford,False,Forward,Guyana,1 November 1977,29520
 1121,Fabio Borini,111,16,Salford City,False,Left/Centre/Right Second Striker,Italy,29 March 1991,756407
-1122,Casemiro,111,15,,False,Centre Central Midfielder,Brazil,23 February 1992,323846
+1122,Casemiro,111,15,Inter Miami CF,False,Centre Defensive Midfielder,Brazil,23 February 1992,797108
 1123,Allan Saint-Maximin,111,12,Fenerbahçe,False,Left Winger,France,12 March 1997,361056
 1124,Josh Brownhill,111,6,,False,Centre Central Midfielder,England,19 December 1995,180093
 1125,Dickson Etuhu,111,4,Blackburn Rovers,False,Centre Defensive Midfielder,Nigeria,8 June 1982,9949
@@ -1502,7 +1502,7 @@
 1501,Danny Granville,81,3,,False,Defender,England,19 January 1975,3534
 1502,Darren Moore,81,2,Burton Albion,False,Defender,Jamaica,22 April 1974,26764
 1503,Pau Torres,81,2,Aston Villa,True,Central Defender,Spain,16 January 1997,341884
-1504,Sergio Reguilón,81,2,Atlético de Madrid,False,Left Full Back,Spain,16 December 1996,355776
+1504,Sergio Reguilón,81,2,Inter Miami CF,False,Left Full Back,Spain,16 December 1996,797102
 1505,Billy Gilmour,81,0,Napoli,False,Defensive Midfielder,Scotland,11 June 2001,738059
 1506,Derek Whyte,81,0,,False,Defender,Scotland,31 August 1968,340
 1507,Oleg Luzhny,81,0,,False,Defender,Ukraine,5 August 1968,3384
@@ -3151,7 +3151,7 @@
 3150,Simo Valakari,20,1,,False,Midfielder,Finland,28 April 1973,2357
 3151,Steve Howard,20,1,,False,Forward,Scotland,10 May 1976,13141
 3152,Thorvaldu Örlygsson,20,1,,False,Midfielder,Iceland,2 August 1966,386
-3153,Abdul Fatawu,20,0,Ipswich Town,True,Right Winger,Ghana,8 March 2004,786120
+3153,Abdul Fatawu Issahaku,20,0,Ipswich Town,True,Right Winger,Ghana,8 March 2004,786120
 3154,Andre Brooks,20,0,Norwich City,False,Midfielder,Jamaica,20 August 2003,785405
 3155,Andy van der Meijde,20,0,PSV,False,Midfielder,Netherlands,30 September 1979,99557
 3156,Bashir Humphreys,20,0,Burnley,False,Centre Central Defender,England,15 March 2003,737211
@@ -3668,7 +3668,7 @@
 3667,Paul Dalglish,11,1,,False,Forward,Scotland,18 February 1977,1721
 3668,Paul Huntington,11,1,Bradford City,False,Defender,England,17 September 1987,377834
 3669,Per Pedersen,11,1,,False,Forward,Denmark,30 March 1969,1332
-3670,Romain Esse,11,1,Millwall,False,Midfielder,England,13 May 2005,794525
+3670,Romain Esse,11,1,Millwall,False,Midfielder,England,13 May 2005,797094
 3671,Sean Thornton,11,1,,False,Midfielder,Ireland,18 May 1983,96286
 3672,Serge Gnabry,11,1,TSG 1899 Hoffenheim,False,Left Winger,Germany,14 July 1995,130947
 3673,Stefan Savic,11,1,Trabzonspor,False,Centre Central Defender,Montenegro,8 January 1991,361627
@@ -3712,7 +3712,7 @@
 3711,Mathieu Berson,11,0,Toulouse,False,Centre Defensive Midfielder,France,23 February 1980,100063
 3712,Matthew Brazier,11,0,Queens Park Rangers,False,Midfielder,England,2 July 1976,1041
 3713,Mauricio Solis,11,0,,False,Midfielder,Costa Rica,13 December 1972,1364
-3714,Mohamadou Kanté,11,0,Paris FC,False,Midfielder,France,20 September 2005,740104
+3714,Mohamadou Kanté,11,0,Paris FC,False,Midfielder,Mali,20 September 2005,740104
 3715,Nathan Wood,11,0,Southampton,False,Central Defender,England,31 May 2002,388465
 3716,Oguchi Onyewu,11,0,Philadelphia Union,False,Defender,United States,13 May 1982,142338
 3717,Paul Robinson,11,0,Hendon,False,Forward,England,20 November 1978,27728
@@ -4196,7 +4196,7 @@
 4195,Rhys Wilmot,6,0,,False,Goalkeeper,Wales,21 February 1962,1081
 4196,Salva Ballesta,6,0,Málaga,False,Centre Striker,Spain,22 May 1975,127474
 4197,Sergei Kornilenko,6,0,Dynamo Kyiv,False,Centre Striker,Belarus,14 June 1983,5672
-4198,Shea Lacey,6,0,Manchester United,False,Right Winger,England,14 April 2007,736963
+4198,Shea Lacey,6,0,,False,Right Winger,England,14 April 2007,736963
 4199,Simon Stewart,6,0,,False,Defender,England,1 November 1973,481
 4200,Siriki Dembélé,6,0,Oxford United,False,Left Winger,Scotland,7 September 1996,363718
 4201,Steve White,6,0,,False,Forward,England,2 January 1959,807
@@ -4634,7 +4634,7 @@
 4633,Brandon Pierrick,2,0,Crystal Palace,False,Right Winger,England,10 December 2001,138686
 4634,Brian Madjo,2,0,Aston Villa,True,Centre Striker,England,12 January 2009,773765
 4635,Bruno Rodriguez,2,0,,False,Forward,France,25 November 1972,2272
-4636,Caleb Kporha,2,0,Crystal Palace,False,Right Full Back,England,15 July 2006,362121
+4636,Caleb Kporha,2,0,,False,Right Full Back,England,15 July 2006,362121
 4637,Callum Marshall,2,0,Huddersfield Town,False,Striker,Northern Ireland,28 November 2004,362658
 4638,Chris Black,2,0,,False,Midfielder,England,7 September 1982,3039
 4639,Chris Casper,2,0,Manchester United,False,Defender,England,28 April 1975,306
@@ -4818,7 +4818,7 @@
 4817,Troy Parrott,2,0,Real Betis,False,Centre Striker,Ireland,4 February 2002,793379
 4818,Tyler Fletcher,2,0,Manchester United,True,Centre Central Midfielder,Scotland,19 March 2007,736961
 4819,Tyler Morton,2,0,Lyon,False,Defensive Midfielder,England,31 October 2002,739765
-4820,Tymur Tutierov,2,0,Sunderland,False,Centre Striker,Ukraine,11 June 2005,364354
+4820,Tymur Tutierov,2,0,,False,Centre Striker,Ukraine,11 June 2005,364354
 4821,Tyrese Francois,2,0,Wigan Athletic,False,Central Midfielder,Australia,16 July 2000,361348
 4822,Vitor Reis,2,0,Manchester City,False,Central Defender,Brazil,12 January 2006,736467
 4823,William Prunier,2,0,,False,Defender,France,14 August 1967,1310
@@ -5002,27 +5002,27 @@
 5001,Joe Sheerin,1,0,,False,Forward,England,8 November 1977,1343
 5002,Joel Asoro,1,0,Metz,False,Left/Right Winger,Sweden,27 April 1999,360391
 5003,Joel Coleman,1,0,Millwall,False,Goalkeeper,England,26 September 1995,740898
-5004,Joel Latibeaudiere,1,0,Coventry City,True,Centre Central Defender,Jamaica,6 January 2000,342351
-5005,Joel Pereira,1,0,Reading,False,Goalkeeper,Portugal,28 June 1996,352477
-5006,Johann Smith,1,0,,False,Forward,United States,25 April 1987,4152
-5007,John Halls,1,0,Aldershot Town,False,Defender,England,14 February 1982,26395
-5008,John Johnson,1,0,Northampton Town,False,Defender,England,16 September 1988,28303
-5009,John Keeley,1,0,,False,Goalkeeper,England,27 July 1961,646
-5010,John Swift,1,0,Portsmouth,False,Midfielder,England,23 June 1995,738523
-5011,Johnny Gorman,1,0,Leyton Orient,False,Winger,Northern Ireland,26 October 1992,11282
-5012,Jon Newby,1,0,Northwich Victoria,False,Forward,England,28 November 1978,96641
-5013,Jon Routledge,1,0,Stockport County,False,Defender,England,23 November 1989,177747
-5014,Jonathan Benteke,1,0,Oldham Athletic,False,Centre Striker,Belgium,28 April 1995,100603
-5015,Jonathan Bewers,1,0,,False,Defender,England,10 September 1982,2057
-5016,Jonathan Franks,1,0,,False,Right Winger,England,8 April 1990,11041
-5017,Jonathan Hutchinson,1,0,,False,Defender,England,2 April 1982,2819
-5018,Jonjo Dickman,1,0,,False,Midfielder,England,22 September 1981,1483
-5019,Jordan Rossiter,1,0,Oldham Athletic,False,Midfielder,England,24 March 1997,731041
-5020,Jordan Slew,1,0,Morecambe,False,Left/Centre Striker,England,7 September 1992,172619
-5021,Jordan Thomas,1,0,,False,Defender,England,2 January 2001,328664
-5022,Joseph Dodoo,1,0,Solihull Moors,False,Forward,England,29 June 1995,736525
-5023,José Crespo,1,0,PAOK Salonika,False,Centre Central Defender,Spain,9 February 1987,34302
-5024,João Virgínia,1,0,Wolverhampton Wanderers,False,Goalkeeper,Portugal,10 October 1999,793200
+5004,Joel Pereira,1,0,Reading,False,Goalkeeper,Portugal,28 June 1996,352477
+5005,Johann Smith,1,0,,False,Forward,United States,25 April 1987,4152
+5006,John Halls,1,0,Aldershot Town,False,Defender,England,14 February 1982,26395
+5007,John Johnson,1,0,Northampton Town,False,Defender,England,16 September 1988,28303
+5008,John Keeley,1,0,,False,Goalkeeper,England,27 July 1961,646
+5009,John Swift,1,0,Portsmouth,False,Midfielder,England,23 June 1995,738523
+5010,Johnny Gorman,1,0,Leyton Orient,False,Winger,Northern Ireland,26 October 1992,11282
+5011,Jon Newby,1,0,Northwich Victoria,False,Forward,England,28 November 1978,96641
+5012,Jon Routledge,1,0,Stockport County,False,Defender,England,23 November 1989,177747
+5013,Jonathan Benteke,1,0,Oldham Athletic,False,Centre Striker,Belgium,28 April 1995,100603
+5014,Jonathan Bewers,1,0,,False,Defender,England,10 September 1982,2057
+5015,Jonathan Franks,1,0,,False,Right Winger,England,8 April 1990,11041
+5016,Jonathan Hutchinson,1,0,,False,Defender,England,2 April 1982,2819
+5017,Jonjo Dickman,1,0,,False,Midfielder,England,22 September 1981,1483
+5018,Jordan Rossiter,1,0,Oldham Athletic,False,Midfielder,England,24 March 1997,731041
+5019,Jordan Slew,1,0,Morecambe,False,Left/Centre Striker,England,7 September 1992,172619
+5020,Jordan Thomas,1,0,,False,Defender,England,2 January 2001,328664
+5021,Joseph Dodoo,1,0,Solihull Moors,False,Forward,England,29 June 1995,736525
+5022,José Crespo,1,0,PAOK Salonika,False,Centre Central Defender,Spain,9 February 1987,34302
+5023,João Virgínia,1,0,Wolverhampton Wanderers,False,Goalkeeper,Portugal,10 October 1999,793200
+5024,Joël Latibeaudiere,1,0,Coventry City,True,Centre Central Defender,Jamaica,6 January 2000,342351
 5025,Juan Angulo,1,0,Sunderland,False,Forward,Ecuador,12 January 2008,794941
 5026,Juanlu Sánchez,1,0,Bournemouth,False,Midfielder,Spain,15 August 2003,795005
 5027,Jun'ai Byfield,1,0,Tottenham Hotspur,False,Central Defender,England,6 December 2008,791988
